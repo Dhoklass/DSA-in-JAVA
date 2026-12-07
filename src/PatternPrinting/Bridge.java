@@ -2,7 +2,7 @@ package PatternPrinting;
 
 public class Bridge {
     static void main(String[] args) {
-        int n = 5;
+        int n = 9;
         int nsp = 1;
 
         for(int i=1; i<=n*2+1; i++){
